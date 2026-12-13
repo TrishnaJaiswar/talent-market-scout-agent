@@ -1,0 +1,96 @@
+{
+    "role": "Data Analyst",
+    "location": "Bangalore, India",
+    "market_brief": {
+        "role": "Data Analyst",
+        "location": "Bangalore, India",
+        "executive_summary": "The Data Analyst market sample for Bangalore, India contains 123 collected postings. The search collected 123 postings across 81 employers. This reflects observed posting activity, not confirmed hires. 7 comparable salary observations were available, with low reliability. The most frequently observed skills were SQL, ETL, Python, Apache Spark, Data Engineering. Skill frequency reflects this sample and does not establish mandatory requirements.",
+        "key_insights": [
+            {
+                "category": "Demand Volume",
+                "insight": "Collected 123 postings across 81 employers. This describes the collected sample, not the entire market.",
+                "evidence": "123 postings collected; 81 distinct employers; target: 50.",
+                "confidence": "Medium"
+            },
+            {
+                "category": "Compensation",
+                "insight": "Salary analysis is based on 7 comparable observations; reliability is low.",
+                "evidence": "7 comparable salary observations; reliability: Low.",
+                "confidence": "Medium"
+            },
+            {
+                "category": "Skill Prevalence",
+                "insight": "The most frequently observed skills in this sample are SQL (9), ETL (8), Python (4). Frequency does not establish a mandatory requirement.",
+                "evidence": "Based on 123 collected postings.",
+                "confidence": "Medium"
+            }
+        ],
+        "hiring_recommendations": [
+            {
+                "priority": "High",
+                "recommendation": "Suggested job title: Data Analyst. Consider highlighting these observed skills in the job description: SQL, ETL, Python. Salary band: Not reliably available.",
+                "reason": "Observed evidence: SQL (9 postings, 7.32%), ETL (8 postings, 6.5%), Python (4 postings, 3.25%). Counts are based on 123 postings. Frequency indicates visibility in this sample, not a mandatory requirement."
+            },
+            {
+                "priority": "Medium",
+                "recommendation": "Suggested job title: Data Analyst. Consider highlighting these observed skills in the job description: Apache Spark, Data Engineering, Power BI. Salary band: Not reliably available.",
+                "reason": "Observed evidence: Apache Spark (4 postings, 3.25%), Data Engineering (4 postings, 3.25%), Power BI (3 postings, 2.44%). Counts are based on 123 postings. Frequency indicates visibility in this sample, not a mandatory requirement."
+            },
+            {
+                "priority": "Low",
+                "recommendation": "Suggested job title: Data Analyst. Consider highlighting these observed skills in the job description: Artificial Intelligence, Data Analysis, Azure. Salary band: Not reliably available.",
+                "reason": "Observed evidence: Artificial Intelligence (2 postings, 1.63%), Data Analysis (2 postings, 1.63%), Azure (2 postings, 1.63%). Counts are based on 123 postings. Frequency indicates visibility in this sample, not a mandatory requirement."
+            }
+        ],
+        "hiring_outlook": {
+            "status": "Competitive",
+            "explanation": "123 postings across 81 employers indicate substantial observed posting activity. This does not confirm hiring outcomes or establish applicant competition."
+        },
+        "data_limitations": [
+            "116 postings did not disclose valid salary data.",
+            "Some salary periods are unspecified. Do not assume annual or monthly compensation.",
+            "116 postings (94.3%) did not disclose valid salary data, limiting compensation analysis.",
+            "Salary period is unspecified; cannot assume annual or monthly figures.",
+            "Snapshot data; cannot infer trends over time."
+        ]
+    },
+    "run_metadata": {
+        "postings_analyzed": 123,
+        "target_postings": 50,
+        "search_retries": 0,
+        "date_range": "last_30_days",
+        "currency": "INR",
+        "search_titles": [
+            "Data Analyst",
+            "Business Data Analyst",
+            "Reporting Analyst",
+            "Business Intelligence Analyst"
+        ],
+        "clarification_questions": [],
+        "clarification_answers": null,
+        "run_notes": [
+            "Hiring request passed the clarity check.",
+            "Generated 4 job-title search variations.",
+            "Groq initiated search attempt 1.",
+            "Collected 123 new postings.",
+            "Total collected postings: 123.",
+            "Data sources: Adzuna API.",
+            "Data types: live.",
+            "Deduplication completed: removed 0 duplicate postings.",
+            "Unique postings remaining: 123.",
+            "Demand analysis completed.",
+            "Compensation analysis completed.",
+            "Skills analysis completed.",
+            "Structured market brief generated successfully.",
+            "Markdown market report generated successfully."
+        ],
+        "assumptions": [
+            "116 postings did not disclose valid salary data.",
+            "Some salary periods are unspecified. Do not assume annual or monthly compensation.",
+            "116 postings (94.3%) did not disclose valid salary data, limiting compensation analysis.",
+            "Salary period is unspecified; cannot assume annual or monthly figures.",
+            "Snapshot data; cannot infer trends over time."
+        ],
+        "errors": []
+    }
+}

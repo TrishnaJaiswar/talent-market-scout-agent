@@ -1,0 +1,53 @@
+{
+    "role": "DevOps Engineer",
+    "location": "Bengaluru",
+    "executive_summary": "The DevOps Engineer market sample for Bengaluru contains 72 collected postings. The search collected 72 postings across 58 employers. This reflects observed posting activity, not confirmed hires. 10 comparable salary observations were available, with moderate reliability. The most frequently observed skills were CI/CD, Azure, AWS, Terraform, Kubernetes. Skill frequency reflects this sample and does not establish mandatory requirements.",
+    "key_insights": [
+        {
+            "category": "Demand Volume",
+            "insight": "Collected 72 postings across 58 employers. This describes the collected sample, not the entire market.",
+            "evidence": "72 postings collected; 58 distinct employers; target: 50.",
+            "confidence": "Medium"
+        },
+        {
+            "category": "Compensation",
+            "insight": "Salary analysis is based on 10 comparable observations; reliability is moderate.",
+            "evidence": "10 comparable salary observations; reliability: Moderate.",
+            "confidence": "Medium"
+        },
+        {
+            "category": "Skill Prevalence",
+            "insight": "The most frequently observed skills in this sample are CI/CD (17), Azure (11), AWS (11). Frequency does not establish a mandatory requirement.",
+            "evidence": "Based on 72 collected postings.",
+            "confidence": "Medium"
+        }
+    ],
+    "hiring_recommendations": [
+        {
+            "priority": "High",
+            "recommendation": "Suggested job title: DevOps Engineer. Consider highlighting these observed skills in the job description: CI/CD, Azure, AWS. Salary band: Not reliably available.",
+            "reason": "Observed evidence: CI/CD (17 postings, 23.61%), Azure (11 postings, 15.28%), AWS (11 postings, 15.28%). Counts are based on 72 postings. Frequency indicates visibility in this sample, not a mandatory requirement."
+        },
+        {
+            "priority": "Medium",
+            "recommendation": "Suggested job title: DevOps Engineer. Consider highlighting these observed skills in the job description: Terraform, Kubernetes, GitHub. Salary band: Not reliably available.",
+            "reason": "Observed evidence: Terraform (6 postings, 8.33%), Kubernetes (6 postings, 8.33%), GitHub (5 postings, 6.94%). Counts are based on 72 postings. Frequency indicates visibility in this sample, not a mandatory requirement."
+        },
+        {
+            "priority": "Low",
+            "recommendation": "Suggested job title: DevOps Engineer. Consider highlighting these observed skills in the job description: Google Cloud, Docker, Git. Salary band: Not reliably available.",
+            "reason": "Observed evidence: Google Cloud (4 postings, 5.56%), Docker (4 postings, 5.56%), Git (2 postings, 2.78%). Counts are based on 72 postings. Frequency indicates visibility in this sample, not a mandatory requirement."
+        }
+    ],
+    "hiring_outlook": {
+        "status": "Competitive",
+        "explanation": "72 postings across 58 employers indicate substantial observed posting activity. This does not confirm hiring outcomes or establish applicant competition."
+    },
+    "data_limitations": [
+        "62 postings did not disclose valid salary data.",
+        "Some salary periods are unspecified. Do not assume annual or monthly compensation.",
+        "62 postings (86.1%) did not disclose valid salary data.",
+        "Salary periods are unspecified; compensation cannot be assumed annual or monthly.",
+        "The snapshot reflects posting volume only; it does not confirm actual hires or time‑to‑fill metrics."
+    ]
+}

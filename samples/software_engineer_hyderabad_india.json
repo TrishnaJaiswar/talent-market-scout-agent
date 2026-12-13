@@ -1,0 +1,52 @@
+{
+    "role": "Software Engineer",
+    "location": "Hyderabad, India",
+    "executive_summary": "The Software Engineer market sample for Hyderabad, India contains 154 collected postings. The search collected 154 postings across 86 employers. This reflects observed posting activity, not confirmed hires. 21 comparable salary observations were available, with moderate reliability. The most frequently observed skills were Java, Python, Microservices, C#, AWS. Skill frequency reflects this sample and does not establish mandatory requirements.",
+    "key_insights": [
+        {
+            "category": "Demand Volume",
+            "insight": "Collected 154 postings across 86 employers. This describes the collected sample, not the entire market.",
+            "evidence": "154 postings collected; 86 distinct employers; target: 50.",
+            "confidence": "Medium"
+        },
+        {
+            "category": "Compensation",
+            "insight": "Salary analysis is based on 21 comparable observations; reliability is moderate.",
+            "evidence": "21 comparable salary observations; reliability: Moderate.",
+            "confidence": "Medium"
+        },
+        {
+            "category": "Skill Prevalence",
+            "insight": "The most frequently observed skills in this sample are Java (41), Python (14), Microservices (13). Frequency does not establish a mandatory requirement.",
+            "evidence": "Based on 154 collected postings.",
+            "confidence": "Medium"
+        }
+    ],
+    "hiring_recommendations": [
+        {
+            "priority": "High",
+            "recommendation": "Consider highlighting these observed skills in the job description: Java, Python, Microservices.",
+            "reason": "These skills were observed in the collected postings: Java (41 postings, 26.62%), Python (14 postings, 9.09%), Microservices (13 postings, 8.44%). Counts are based on 154 postings. Frequency indicates visibility in this sample, not a mandatory requirement."
+        },
+        {
+            "priority": "Medium",
+            "recommendation": "Consider highlighting these observed skills in the job description: C#, AWS, SQL.",
+            "reason": "These skills were observed in the collected postings: C# (9 postings, 5.84%), AWS (8 postings, 5.19%), SQL (8 postings, 5.19%). Counts are based on 154 postings. Frequency indicates visibility in this sample, not a mandatory requirement."
+        },
+        {
+            "priority": "Low",
+            "recommendation": "Consider highlighting these observed skills in the job description: Agentic AI, TypeScript, MongoDB.",
+            "reason": "These skills were observed in the collected postings: Agentic AI (6 postings, 3.9%), TypeScript (6 postings, 3.9%), MongoDB (5 postings, 3.25%). Counts are based on 154 postings. Frequency indicates visibility in this sample, not a mandatory requirement."
+        }
+    ],
+    "hiring_outlook": {
+        "status": "Competitive",
+        "explanation": "154 postings across 86 employers indicate substantial observed posting activity. This does not confirm hiring outcomes or establish applicant competition."
+    },
+    "data_limitations": [
+        "133 postings did not disclose valid salary data.",
+        "Some salary periods are unspecified. Do not assume annual or monthly compensation.",
+        "Compensation periods are unspecified; cannot assume annual or monthly figures.",
+        "Snapshot reflects a single point in time; cannot infer trends."
+    ]
+}

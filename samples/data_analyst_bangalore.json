@@ -1,0 +1,50 @@
+{
+    "role": "Software Engineer",
+    "location": "Austin, Texas",
+    "executive_summary": "The available data consists of a single synthetic posting for a Software Engineer in Austin, Texas, indicating limited market insight. Salary is reported in INR, which does not reflect local compensation norms. Due to the extremely small sample size, reliable hiring outlook cannot be determined.",
+    "key_insights": [
+        {
+            "category": "Demand",
+            "insight": "The market demand cannot be reliably gauged due to the single synthetic posting.",
+            "evidence": "total_postings: 1; target_postings: 50; demand_level: Limited",
+            "confidence": "Low"
+        },
+        {
+            "category": "Compensation",
+            "insight": "Reported salary is in INR, which is not comparable to typical Austin compensation levels.",
+            "evidence": "median_salary: 100000 INR per year; salary_disclosed_count: 1; currency: INR",
+            "confidence": "Low"
+        },
+        {
+            "category": "Skills",
+            "insight": "Python, FastAPI, and AWS appear in the sole posting, but broader skill trends cannot be inferred.",
+            "evidence": "top_skills: python, fastapi, aws each at 100% from 1 posting",
+            "confidence": "Low"
+        }
+    ],
+    "hiring_recommendations": [
+        {
+            "priority": "High",
+            "recommendation": "Supplement synthetic data with real-time job board feeds, local recruiter networks, and industry salary surveys.",
+            "reason": "Sample size is too small and not representative of the Austin market."
+        },
+        {
+            "priority": "Medium",
+            "recommendation": "Obtain local salary benchmarks (e.g., from BLS, Glassdoor, Payscale) for Software Engineers in Austin.",
+            "reason": "Compensation is reported in INR, which is not applicable to the U.S. market."
+        },
+        {
+            "priority": "Low",
+            "recommendation": "Validate skill demand by reviewing multiple real postings to confirm core technology stacks.",
+            "reason": "Only one posting listed Python, FastAPI, and AWS as required skills."
+        }
+    ],
+    "hiring_outlook": {
+        "status": "Insufficient data",
+        "explanation": "Only one synthetic posting was collected, far below the target of 50, and the data source is synthetic test data. This prevents a trustworthy assessment of demand in Austin."
+    },
+    "data_limitations": [
+        "Only 1 postings were collected, below the target of 50.",
+        "The dataset contains synthetic test fixtures, not real job-market postings."
+    ]
+}

@@ -1,0 +1,66 @@
+{
+    "role": "AI Engineer",
+    "location": "Bangalore, India",
+    "executive_summary": "Bangalore’s AI Engineer market shows a high volume of postings (150) across 97 distinct employers, indicating strong demand. Salary transparency is low (7.3% disclosed), with disclosed median compensation around INR 2.5 M. Core technical expectations centre on Machine Learning, Generative AI, and LLM‑related skills, complemented by Python and cloud expertise.",
+    "key_insights": [
+        {
+            "category": "Demand Volume",
+            "insight": "The Bangalore AI Engineer market is actively expanding, with a wide variety of seniority levels and niche titles.",
+            "evidence": "150 total postings across 97 companies; demand_level marked 'High' in source data.",
+            "confidence": "High"
+        },
+        {
+            "category": "Salary Transparency",
+            "insight": "Compensation data is limited; disclosed figures suggest competitive pay but cannot be generalized.",
+            "evidence": "Only 11 of 150 postings disclosed salary (7.33%); median disclosed salary INR 2.5 M, middle 50% INR 2‑3.75 M.",
+            "confidence": "Medium"
+        },
+        {
+            "category": "Skill Concentration",
+            "insight": "Core AI/ML expertise remains the baseline expectation, while generative and LLM capabilities are fast‑growing differentiators.",
+            "evidence": "Machine Learning (31.33%), Generative AI (14%), LLMs (8.67%) are the top three skills by posting frequency.",
+            "confidence": "High"
+        },
+        {
+            "category": "Role Diversity",
+            "insight": "Candidates should be prepared for varied role expectations, from hands‑on engineering to strategic leadership.",
+            "evidence": "Job title distribution includes 45 distinct titles ranging from intern to director level.",
+            "confidence": "Medium"
+        }
+    ],
+    "hiring_recommendations": [
+        {
+            "priority": "High",
+            "recommendation": "Demonstrate end‑to‑end ML pipeline experience, model training, evaluation, and deployment.",
+            "reason": "Machine Learning appears in 31% of postings, the single most common skill."
+        },
+        {
+            "priority": "High",
+            "recommendation": "Showcase projects with LLM fine‑tuning, prompt engineering, and generative model integration.",
+            "reason": "Generative AI is required in 14% of postings, reflecting a rapid growth area."
+        },
+        {
+            "priority": "Medium",
+            "recommendation": "Include familiarity with LLM APIs, agentic frameworks, and RAG architectures.",
+            "reason": "LLMs, AI Agents, and Agentic AI together appear in ~17% of postings, indicating emerging but not universal demand."
+        },
+        {
+            "priority": "Medium",
+            "recommendation": "Highlight Python proficiency, especially libraries such as PyTorch, TensorFlow, and LangChain.",
+            "reason": "Python is listed in 6% of postings and is the de‑facto language for AI development."
+        },
+        {
+            "priority": "Medium",
+            "recommendation": "Obtain certifications or hands‑on experience with cloud AI services and CI/CD pipelines for ML.",
+            "reason": "Cloud platforms (Google Cloud 2.7%, Azure 2%) and MLOps (1.33%) are emerging requirements."
+        }
+    ],
+    "hiring_outlook": {
+        "status": "Competitive",
+        "explanation": "150 postings across 97 employers indicate substantial hiring-market activity. This may also mean greater competition among applicants."
+    },
+    "data_limitations": [
+        "139 postings did not disclose valid salary data.",
+        "Some salary periods are unspecified. Do not assume annual or monthly compensation."
+    ]
+}
